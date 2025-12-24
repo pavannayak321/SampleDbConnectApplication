@@ -1,0 +1,6 @@
+@SampleDbConnectApplication_HostAddress = http://localhost:5177
+
+GET {{SampleDbConnectApplication_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
